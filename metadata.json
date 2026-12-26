@@ -1,0 +1,6 @@
+{
+  "name": "Anadolu Ritim Stüdyosu",
+  "description": "98 BPM, 30 saniyelik 4/4 Oyun Havası ve Hicaz makamında 3 kanallı Anadolu ritim müziği mikseri, Key Piano Roll ve WAV/MIDI dışa aktarım stüdyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
